@@ -11,9 +11,9 @@
   --paper:#F4F1E6;
   --paper-dim:#AAB6CC;
   --paper-faint:#7A87A3;
-  --signal:#FF6A3D;
-  --signal-strong:#FF7F3F;
-  --signal-dim:rgba(255,106,61,0.14);
+  --signal:#3D8BFF;
+  --signal-strong:#5DA1FF;
+  --signal-dim:rgba(61,139,255,0.14);
   --mint:#37D699;
   --danger:#FF5A72;
   --radius-s:6px;
@@ -107,8 +107,8 @@ h1,h2,h3{font-family:var(--font-display);font-weight:600;letter-spacing:-.01em;c
   white-space:nowrap;
 }
 .btn:focus-visible{outline:2px solid var(--signal);outline-offset:3px}
-.btn-primary{background:var(--signal);color:var(--ink-900);box-shadow:0 8px 24px -8px rgba(255,106,61,.55)}
-.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px -10px rgba(255,106,61,.65)}
+.btn-primary{background:var(--signal);color:var(--ink-900);box-shadow:0 8px 24px -8px rgba(61,139,255,.55)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px -10px rgba(61,139,255,.65)}
 .btn-ghost{background:transparent;color:var(--paper);border-color:var(--line)}
 .btn-ghost:hover{border-color:var(--paper-dim);transform:translateY(-2px)}
 .btn-sm{padding:10px 18px;font-size:13.5px}
@@ -361,7 +361,7 @@ h1,h2,h3{font-family:var(--font-display);font-weight:600;letter-spacing:-.01em;c
 .price-card:hover{transform:translateY(-6px)}
 .price-card.featured{
   border-color:var(--signal);
-  background:linear-gradient(180deg,rgba(255,106,61,.08),var(--ink-800) 55%);
+  background:linear-gradient(180deg,rgba(61,139,255,.08),var(--ink-800) 55%);
 }
 .price-badge{
   position:absolute;top:-13px;left:28px;
@@ -465,7 +465,7 @@ h1,h2,h3{font-family:var(--font-display);font-weight:600;letter-spacing:-.01em;c
   border:1px solid var(--line);
   padding:clamp(48px,7vw,90px) clamp(24px,6vw,80px);
   text-align:center;position:relative;overflow:hidden;
-  background:radial-gradient(120% 140% at 50% 0%, rgba(255,106,61,.14), transparent 60%), var(--ink-800);
+  background:radial-gradient(120% 140% at 50% 0%, rgba(61,139,255,.14), transparent 60%), var(--ink-800);
 }
 .cta-final h2{margin-bottom:18px}
 .cta-final .lede{margin:0 auto 38px;text-align:center}
